@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Acme Corp",
+    "type": "Employer",
+    "email": "contact@acme.com",
+    "contact": "416-111-2222",
+    "status": "Active"
+  },
+  {
+    "name": "John Doe",
+    "type": "Individual",
+    "email": "john.doe@example.com",
+    "contact": "647-333-4444",
+    "status": "Inactive"
+  }
+]

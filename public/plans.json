@@ -1,0 +1,16 @@
+[
+  {
+    "client": "Acme Corp",
+    "plan_name": "Premium Health",
+    "start_date": "2023-01-01",
+    "end_date": "2023-12-31",
+    "status": "Active"
+  },
+  {
+    "client": "John Doe",
+    "plan_name": "Basic Care",
+    "start_date": "2022-05-01",
+    "end_date": "2023-04-30",
+    "status": "Expired"
+  }
+]

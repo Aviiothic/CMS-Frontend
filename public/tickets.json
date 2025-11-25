@@ -1,0 +1,16 @@
+[
+  {
+    "client": "Acme Corp",
+    "issue_type": "Billing",
+    "description": "Incorrect invoice amount",
+    "date": "2023-03-10",
+    "status": "Open"
+  },
+  {
+    "client": "John Doe",
+    "issue_type": "Coverage",
+    "description": "Plan not covering medication",
+    "date": "2023-02-20",
+    "status": "Resolved"
+  }
+]

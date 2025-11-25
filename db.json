@@ -1,0 +1,304 @@
+{
+  "clients": [
+    {
+      "id": 11,
+      "name": "Anupam Kumar",
+      "type": "Individual",
+      "email": "anupam.kumar@example.com",
+      "contact": "9876543210",
+      "status": "Active"
+    },
+    {
+      "id": 12,
+      "name": "TechNova Pvt Ltd",
+      "type": "Employer",
+      "email": "support@technova.in",
+      "contact": "9123456789",
+      "status": "Active"
+    },
+    {
+      "id": 1,
+      "name": "Acme Corp",
+      "type": "Employer",
+      "email": "contact@acme.com",
+      "contact": "416-111-2222",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "type": "Individual",
+      "email": "john.doe@example.com",
+      "contact": "647-333-4444",
+      "status": "Inactive"
+    },
+    {
+      "id": 3,
+      "name": "Rohit Sharma",
+      "type": "Individual",
+      "email": "rohit.sharma@example.com",
+      "contact": "9988776655",
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Lakshmi Enterprises",
+      "type": "Employer",
+      "email": "info@lakshmi-enterprises.in",
+      "contact": "9876501234",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Priya Singh",
+      "type": "Individual",
+      "email": "priya.singh@example.com",
+      "contact": "9012345678",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Future Minds Pvt Ltd",
+      "type": "Employer",
+      "email": "contact@futureminds.in",
+      "contact": "9080706050",
+      "status": "Active"
+    },
+    {
+      "id": 7,
+      "name": "Amit Verma",
+      "type": "Individual",
+      "email": "amit.verma@example.com",
+      "contact": "9876123450",
+      "status": "Inactive"
+    },
+    {
+      "id": 8,
+      "name": "Bright Vision Pvt Ltd",
+      "type": "Employer",
+      "email": "hr@brightvision.in",
+      "contact": "9543217890",
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "name": "Sneha Choudhary",
+      "type": "Individual",
+      "email": "sneha.choudhary@example.com",
+      "contact": "9638527410",
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Sunrise Group",
+      "type": "Employer",
+      "email": "admin@sunrise-group.com",
+      "contact": "9898989898",
+      "status": "Inactive"
+    },
+    {
+      "id": "df0c",
+      "name": "Ankita Singh",
+      "type": "Individual",
+      "email": "ankita.singh@example.com",
+      "contact": "8877000276",
+      "status": "Active"
+    }
+  ],
+  "plans": [
+    {
+      "id": 1,
+      "client": "Acme Corp",
+      "plan_name": "Premium Health",
+      "start_date": "2023-01-01",
+      "end_date": "2023-12-31",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "client": "John Doe",
+      "plan_name": "Basic Care",
+      "start_date": "2022-05-01",
+      "end_date": "2023-04-30",
+      "status": "Expired"
+    },
+    {
+      "id": 11,
+      "client": "Anupam Kumar",
+      "plan_name": "Premium Health Plus",
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31",
+      "status": "Active"
+    },
+    {
+      "id": 12,
+      "client": "TechNova Pvt Ltd",
+      "plan_name": "Corporate Care",
+      "start_date": "2024-02-01",
+      "end_date": "2025-01-31",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "client": "Rohit Sharma",
+      "plan_name": "Basic Health",
+      "start_date": "2023-06-01",
+      "end_date": "2024-05-31",
+      "status": "Expired"
+    },
+    {
+      "id": 4,
+      "client": "Lakshmi Enterprises",
+      "plan_name": "Enterprise Gold",
+      "start_date": "2024-01-15",
+      "end_date": "2025-01-14",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "client": "Priya Singh",
+      "plan_name": "Women Wellness",
+      "start_date": "2023-09-01",
+      "end_date": "2024-08-31",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "client": "Future Minds Pvt Ltd",
+      "plan_name": "Corporate Shield",
+      "start_date": "2022-04-01",
+      "end_date": "2023-03-31",
+      "status": "Expired"
+    },
+    {
+      "id": 7,
+      "client": "Amit Verma",
+      "plan_name": "Essential Health",
+      "start_date": "2023-01-01",
+      "end_date": "2023-12-31",
+      "status": "Expired"
+    },
+    {
+      "id": 8,
+      "client": "Bright Vision Pvt Ltd",
+      "plan_name": "Vision Protect",
+      "start_date": "2024-03-01",
+      "end_date": "2025-02-28",
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "client": "Sneha Choudhary",
+      "plan_name": "Fitness Health",
+      "start_date": "2023-11-01",
+      "end_date": "2024-10-31",
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "client": "Sunrise Group",
+      "plan_name": "Corporate Platinum",
+      "start_date": "2022-10-01",
+      "end_date": "2023-09-30",
+      "status": "Expired"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "client": "Acme Corp",
+      "issue_type": "Billing",
+      "description": "Incorrect invoice amount",
+      "date": "2023-03-10",
+      "status": "Open"
+    },
+    {
+      "id": 2,
+      "client": "John Doe",
+      "issue_type": "Coverage",
+      "description": "Plan not covering medication",
+      "date": "2023-02-20",
+      "status": "Resolved"
+    },
+    {
+      "id": 11,
+      "client": "Anupam Kumar",
+      "issue_type": "Coverage",
+      "description": "Medicine not covered under the selected plan",
+      "date": "2024-01-15",
+      "status": "Open"
+    },
+    {
+      "id": 12,
+      "client": "TechNova Pvt Ltd",
+      "issue_type": "Billing",
+      "description": "Overcharged premium for employees",
+      "date": "2024-02-10",
+      "status": "Resolved"
+    },
+    {
+      "id": 3,
+      "client": "Rohit Sharma",
+      "issue_type": "Card Delivery",
+      "description": "Health card not delivered yet",
+      "date": "2023-12-12",
+      "status": "Open"
+    },
+    {
+      "id": 4,
+      "client": "Lakshmi Enterprises",
+      "issue_type": "Portal Access",
+      "description": "Unable to login to the corporate portal",
+      "date": "2024-02-05",
+      "status": "Resolved"
+    },
+    {
+      "id": 5,
+      "client": "Priya Singh",
+      "issue_type": "Claim",
+      "description": "Claim rejected without valid reason",
+      "date": "2024-01-30",
+      "status": "Open"
+    },
+    {
+      "id": 6,
+      "client": "Future Minds Pvt Ltd",
+      "issue_type": "Coverage",
+      "description": "Employee policy coverage mismatch",
+      "date": "2023-11-20",
+      "status": "Open"
+    },
+    {
+      "id": 7,
+      "client": "Amit Verma",
+      "issue_type": "Billing",
+      "description": "Incorrect invoice",
+      "date": "2023-05-15",
+      "status": "Resolved"
+    },
+    {
+      "id": 8,
+      "client": "Bright Vision Pvt Ltd",
+      "issue_type": "Service",
+      "description": "Poor support response time",
+      "date": "2024-03-10",
+      "status": "Open"
+    },
+    {
+      "id": 9,
+      "client": "Sneha Choudhary",
+      "issue_type": "Hospital Network",
+      "description": "Preferred hospital not in network",
+      "date": "2024-01-19",
+      "status": "Resolved"
+    },
+    {
+      "id": 10,
+      "client": "Sunrise Group",
+      "issue_type": "Claim",
+      "description": "Multiple employees claim stuck in processing",
+      "date": "2023-08-01",
+      "status": "Open"
+    }
+  ]
+}
